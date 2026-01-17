@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+:root {
+  --glass-bg: #FFFFFF;
+  --glass-border: #E5E7EB;
+  --glass-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+  --brand-primary: #2EC4B6; /* Muted Teal */
+  --brand-secondary: #0F172A; /* Near Black */
+  --text-primary: #0F172A;
+  --text-secondary: #64748B;
+  --bg-page: #F6F7F9;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  @apply text-slate-900 antialiased;
+  background-color: var(--bg-page);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.code-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: #CBD5E1 transparent;
+}
+
+.glass {
+  background: var(--glass-bg);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--glass-shadow);
+}
+
+
